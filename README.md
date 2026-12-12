@@ -65,12 +65,12 @@ Place the following local inputs in the **repository root** before running the c
 
 | Input | Purpose |
 |---|---|
-| `rawdata.xlsx` | Experimental composition, processing, current-density, voltage, and anodic-efficiency data. |
+| [`rawdata.xlsx`](rawdata.xlsx) | Included dataset: 1,040 experimental records in `Sheet1` with English column headers. |
 | `outputs_GBstack_hpo/` | Previously trained stacking-model results and OOF outputs, required when regenerating figures without retraining. |
 | `outputs_design_search_multiCD_selected/` | Trained screening models and retained high-throughput candidates. |
 | Local BERT and BatteryBERT cache | Transformer tokenizer and encoder weights used by the text and fusion branches. |
 
-These inputs are intentionally excluded from version control. Generated models, figures, caches, and intermediate outputs are also excluded through `.gitignore`.
+The workbook is included in the repository root. Only the nine processing headers were translated; values, formulas, and row order were preserved. Extrusion speed is in mm/s and total rolling reduction is in percent. The training script recognizes the English headers, but some legacy figure and screening scripts still expect the original Chinese processing headers. Other inputs and generated outputs are not bundled.
 
 ## Environment Setup
 

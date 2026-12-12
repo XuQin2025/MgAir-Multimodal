@@ -33,6 +33,7 @@ data/
 *.xls
 *.csv
 *.tsv
+!/rawdata.xlsx
 
 # Operating-system files
 .DS_Store
